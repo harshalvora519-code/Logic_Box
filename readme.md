@@ -1,455 +1,228 @@
-<!-- REPOSITORY BANNER -->
-
-
+# ⭐ Pattern Generator & Number Analyzer
 
 <p align="center">
 
-<img src="banner.png" alt="Project Banner" width="100%">
+![Python](https://img.shields.io/badge/Python-3.x-blue?logo=python)
+![CLI](https://img.shields.io/badge/Interface-CLI-success)
+![Status](https://img.shields.io/badge/Status-Completed-brightgreen)
+![Level](https://img.shields.io/badge/Level-Beginner-orange)
 
 </p>
 
+<p align="center">
+A <b>menu-driven Python CLI application</b> demonstrating core programming concepts such as loops, conditionals, algorithmic thinking, and structured user interaction.
+</p>
 
-
-\# ⭐ Pattern Generator \& Number Analyzer
-
-
-
-!\[Python](https://img.shields.io/badge/Python-3.x-blue)
-
-!\[CLI](https://img.shields.io/badge/Interface-Command%20Line-success)
-
-!\[Status](https://img.shields.io/badge/Status-Completed-brightgreen)
-
-!\[Beginner Friendly](https://img.shields.io/badge/Level-Beginner-orange)
-
-
-
-A \*\*menu-driven Python CLI application\*\* demonstrating core programming concepts including loops, conditionals, algorithmic thinking, and structured user interaction.
-
-
-
-The project focuses on \*\*clean logic design and problem-solving using Python fundamentals\*\*.
-
-
+<p align="center">
+The project focuses on <b>clean logic design and problem-solving using Python fundamentals</b>.
+</p>
 
 ---
 
+# 📸 Project Screenshots
 
+## ⭐ Pattern Generator
 
-\# 📸 Project Screenshots
-
-
-
-\## ⭐ Pattern Generator
-
-
-
-!\[Pattern Generator](PR\_2.png)
-
-
+<p align="center">
+<img src="PR_2.png" width="500">
+</p>
 
 ---
 
+## 🔢 Number Analyzer
 
-
-\## 🔢 Number Analyzer
-
-
-
-!\[Number Analyzer](PR\_2.1.png)
-
-
+<p align="center">
+<img src="PR_2.1.png" width="500">
+</p>
 
 ---
 
+# ✨ Features
 
+## ⭐ Pattern Generator
 
-\# ✨ Features
-
-
-
-\### ⭐ Pattern Generator
-
-
-
-\* Accepts number of rows from user
-
-\* Generates a \*\*right-angled star pattern\*\*
-
-\* Demonstrates \*\*nested loop logic\*\*
-
-
+* Accepts number of rows from user
+* Generates a **right-angled star pattern**
+* Demonstrates **nested loop logic**
 
 Example output:
-
-
-
-```id="ex1"
-
-\*
-
-\*\*
-
-\*\*\*
-
-\*\*\*\*
-
-\*\*\*\*\*
 
 ```
-
-
+*
+**
+***
+****
+*****
+```
 
 ---
 
+## 🔢 Number Analyzer
 
-
-\### 🔢 Number Analyzer
-
-
-
-\* Accepts \*\*start\*\* and \*\*end\*\* values
-
-\* Determines \*\*Odd / Even numbers\*\*
-
-\* Calculates the \*\*sum of numbers in the range\*\*
-
-
+* Accepts **start** and **end** values
+* Determines **Odd / Even numbers**
+* Calculates the **sum of numbers in the range**
 
 Example output:
 
-
-
-```id="ex2"
-
+```
 Number 1 is Odd
-
 Number 2 is Even
-
 Number 3 is Odd
-
 ...
 
 Sum of all numbers from 1 to 10 is: 55
-
 ```
-
-
 
 ---
 
+# 🧠 Program Flow (Flowchart)
 
-
-\# 🧠 Program Flow (Flowchart)
-
-
-
-```mermaid id="flowchart"
-
+```mermaid
 flowchart TD
 
-
-
-A\[Start Program] --> B\[Display Menu]
-
-
+A[Start Program] --> B[Display Menu]
 
 B --> C{User Choice}
 
-
-
-C -->|1| D\[Pattern Generator]
-
-D --> E\[Enter Rows]
-
-E --> F\[Generate Pattern]
-
+C -->|1| D[Pattern Generator]
+D --> E[Enter Rows]
+E --> F[Generate Pattern]
 F --> B
 
-
-
-C -->|2| G\[Number Analyzer]
-
-G --> H\[Enter Start Range]
-
-H --> I\[Enter End Range]
-
-I --> J\[Check Odd / Even]
-
-J --> K\[Calculate Sum]
-
+C -->|2| G[Number Analyzer]
+G --> H[Enter Start Range]
+H --> I[Enter End Range]
+I --> J[Check Odd / Even]
+J --> K[Calculate Sum]
 K --> B
 
+C -->|3| L[Exit Program]
 
-
-C -->|3| L\[Exit Program]
-
-
-
-L --> M\[End]
-
+L --> M[End]
 ```
-
-
 
 ---
 
+# ⚙️ Algorithm Diagram
 
-
-\# ⚙️ Algorithm Diagram
-
-
-
-```mermaid id="algorithm"
-
+```mermaid
 flowchart LR
 
+A[Input Start Range]
+A --> B[Input End Range]
 
-
-A\[Input Start Range]
-
-A --> B\[Input End Range]
-
-
-
-B --> C\[Loop through numbers]
-
-
+B --> C[Loop through numbers]
 
 C --> D{Number % 2 == 0}
 
+D -->|True| E[Print Even]
+D -->|False| F[Print Odd]
 
-
-D -->|True| E\[Print Even]
-
-D -->|False| F\[Print Odd]
-
-
-
-E --> G\[Add to Sum]
-
+E --> G[Add to Sum]
 F --> G
-
-
 
 G --> H{More Numbers?}
 
-
-
 H -->|Yes| C
-
-H -->|No| I\[Print Total Sum]
-
+H -->|No| I[Print Total Sum]
 ```
-
-
 
 ---
 
+# 📂 Project Structure
 
-
-\# 📂 Professional Project Structure
-
-
-
-```id="structure"
-
-Pattern-Generator-Number-Analyzer
-
+```
+Project_2
 │
-
-├── pr\_2.py
-
+├── pr_2.py
+├── PR_2.png
+├── PR_2.1.png
 │
-
-├── assets
-
-│   ├── banner.png
-
-│   ├── demo.gif
-
-│
-
-├── PR\_2.png
-
-├── PR\_2.1.png
-
-│
-
 └── README.md
-
 ```
 
+---
 
+# 🛠 Technologies Used
+
+* 🐍 Python 3
+* 💻 Command Line Interface (CLI)
 
 ---
 
+# 🧩 Python Concepts Demonstrated
 
+This project demonstrates the following **Python fundamentals**:
 
-\# 🛠 Technologies Used
-
-
-
-\* 🐍 Python 3
-
-\* 💻 Command Line Interface (CLI)
-
-
-
----
-
-
-
-\# 🧩 Python Concepts Demonstrated
-
-
-
-This project highlights the following \*\*Python fundamentals\*\* recruiters look for:
-
-
-
-\* Control Flow (`if / else`)
-
-\* Iteration (`for loops`)
-
-\* Nested loops
-
-\* User input handling
-
-\* Conditional logic
-
-\* Menu-driven program design
-
-\* Basic algorithm implementation
-
-
+* Control Flow (`if / else`)
+* Iteration (`for loops`)
+* Nested loops
+* User input handling
+* Conditional logic
+* Menu-driven program design
+* Basic algorithm implementation
 
 ---
 
+# 🚀 How to Run the Project
 
-
-\# 🚀 How to Run the Project
-
-
-
-\### 1️⃣ Clone Repository
-
-
-
-```id="run1"
-
-git clone https://github.com/harshalvora519-code/Project\_2.git
+## 1️⃣ Clone Repository
 
 ```
-
-
-
----
-
-
-
-\### 2️⃣ Navigate to Project
-
-
-
-```id="run2"
-
-cd Project\_2
-
+git clone https://github.com/harshalvora519-code/Logic_Box.git
 ```
 
-
-
 ---
 
-
-
-\### 3️⃣ Run Program
-
-
-
-```id="run3"
-
-python pr\_2.py
+## 2️⃣ Navigate to Project
 
 ```
-
-
+cd Project_2
+```
 
 ---
 
+## 3️⃣ Run Program
 
+```
+python pr_2.py
+```
 
-\# 📚 What This Project Demonstrates
+---
 
-
+# 📚 What This Project Demonstrates
 
 ✔ Problem solving using Python
-
 ✔ Writing structured CLI programs
-
 ✔ Basic algorithm design
-
 ✔ User interaction through terminal input
-
 ✔ Logical pattern generation
-
-
 
 ---
 
-
-
-\# 🔮 Future Improvements
-
-
+# 🔮 Future Improvements
 
 Possible enhancements:
 
-
-
-\* Add \*\*more pattern types\*\*
-
-\* Implement \*\*prime number detection\*\*
-
-\* Add \*\*average calculation\*\*
-
-\* Add \*\*colored terminal output\*\*
-
-\* Convert to \*\*GUI using Tkinter\*\*
-
-\* Convert to \*\*Web app using Flask\*\*
-
-
+* Add **more pattern types**
+* Implement **prime number detection**
+* Add **average calculation**
+* Add **colored terminal output**
+* Convert to **GUI using Tkinter**
+* Convert to **Web app using Flask**
 
 ---
 
+# 👨‍💻 Author
 
-
-\# 👨‍💻 Author
-
-
-
-\*\*Harshal Vora\*\*
-
-
+**Harshal Vora**
 
 GitHub
-
 https://github.com/harshalvora519-code
-
-
 
 ---
 
+# 📄 License
 
-
-\# 📄 License
-
-
-
-Open-source project available for \*\*learning and educational purposes\*\*.
-
-
-
-"# Project_2" 
+Open-source project available for **learning and educational purposes**.
