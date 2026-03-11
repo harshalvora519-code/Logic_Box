@@ -24,7 +24,7 @@ The project focuses on <b>clean logic design and problem-solving using Python fu
 ## ⭐ Pattern Generator
 
 <p align="center">
-<img src="PR_2.png" width="500">
+<img src="PR_2.1.png" width="500">
 </p>
 
 ---
@@ -32,7 +32,7 @@ The project focuses on <b>clean logic design and problem-solving using Python fu
 ## 🔢 Number Analyzer
 
 <p align="center">
-<img src="PR_2.1.png" width="500">
+<img src="PR_2.png" width="500">
 </p>
 
 ---
